@@ -1,0 +1,1 @@
+This repo is for advent of code puzzle solutions 2026.
